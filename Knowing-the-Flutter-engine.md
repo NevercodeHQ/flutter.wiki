@@ -1,5 +1,3 @@
-# Knowing the Flutter engine
-
 ## Setup
 
 - Great Wiki page, usually up-to-date:
